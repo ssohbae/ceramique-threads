@@ -1,0 +1,9 @@
+assets/
+webi/
+output/
+*.py
+*.md
+*.pptx
+ceramique_threads.html
+ceramique_threads_final.html
+CLAUDE.md
